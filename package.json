@@ -1,0 +1,30 @@
+{
+  "name": "iturri",
+  "version": "0.2.3",
+  "description": "Client + CLI for the Iturri verified market-data API — quality-flagged candles, funding, open interest, order flow and ML-ready bundles for trading bots and AI agents. MCP + x402 native.",
+  "keywords": [
+    "trading",
+    "market-data",
+    "crypto",
+    "equities",
+    "ohlcv",
+    "backtesting",
+    "quant",
+    "trading-bot",
+    "mcp",
+    "ai-agent",
+    "verified-data",
+    "x402"
+  ],
+  "homepage": "https://iturri.ai",
+  "bugs": { "email": "source@iturri.ai" },
+  "repository": { "type": "git", "url": "git+https://github.com/iturri-ai/iturri-js.git" },
+  "author": "Iturri <source@iturri.ai> (https://iturri.ai)",
+  "type": "module",
+  "main": "index.mjs",
+  "exports": "./index.mjs",
+  "bin": { "iturri": "cli.mjs" },
+  "engines": { "node": ">=18" },
+  "license": "MIT",
+  "files": ["index.mjs", "cli.mjs", "README.md"]
+}
