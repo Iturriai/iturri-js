@@ -1,6 +1,6 @@
 {
   "name": "iturri",
-  "version": "0.2.3",
+  "version": "0.2.4",
   "description": "Client + CLI for the Iturri verified market-data API — quality-flagged candles, funding, open interest, order flow and ML-ready bundles for trading bots and AI agents. MCP + x402 native.",
   "keywords": [
     "trading",
@@ -18,7 +18,7 @@
   ],
   "homepage": "https://iturri.ai",
   "bugs": { "email": "source@iturri.ai" },
-  "repository": { "type": "git", "url": "git+https://github.com/iturri-ai/iturri-js.git" },
+  "repository": { "type": "git", "url": "git+https://github.com/Iturriai/iturri-js.git" },
   "author": "Iturri <source@iturri.ai> (https://iturri.ai)",
   "type": "module",
   "main": "index.mjs",

@@ -46,8 +46,10 @@ export async function features(symbol, tf, { start, end } = {}) {
 
 /** Funding settlement history from listing date. */
 export const funding = (symbol, o = {}) => get("/api/funding", { symbol, ...o });
-/** Hourly open interest with quality flags. */
+/** Open interest with quality flags (tf: 1h default | 5m archive-native). */
 export const openInterest = (symbol, o = {}) => get("/api/oi", { symbol, ...o });
+/** Positioning ratios @5m: top-trader + global long/short, taker vol ratio. */
+export const longShort = (symbol, o = {}) => get("/api/long_short", { symbol, ...o });
 /** Taker buy/sell imbalance + trade counts (tf: 1h|1d). */
 export const orderflow = (symbol, o = {}) => get("/api/orderflow", { symbol, ...o });
 /** Context series: fear_greed_1d, VIX_1d, DXY_1d, TNX_1d, DJI_1d. */
